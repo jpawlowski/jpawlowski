@@ -16,7 +16,7 @@ Much of what's on this page grew out of what I build alongside that, a good part
 
 ### Electricity is cheaper if you know when
 
-[**Tibber Prices & Planning**](https://github.com/jpawlowski/hass.tibber_prices) turns Tibber's quarter-hourly prices into best and peak price periods, forecasts, scheduling actions, and its own dashboard cards. It's in the HACS default store. Not affiliated with Tibber.
+[**Tibber Prices & Planning**](https://github.com/jpawlowski/hass.tibber_prices) turns Tibber's quarter-hourly prices into best and peak price periods, forecasts, scheduling actions, and its own dashboard cards. It's in the HA Marketplace. Not affiliated with Tibber.
 
 <a href="https://github.com/jpawlowski/hass.tibber_prices">
   <picture>
