@@ -1,16 +1,43 @@
-### Hi there 👋
+# Julian Pawlowski
 
-<!--
-**jpawlowski/jpawlowski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a founding partner at [Workoho](https://workoho.com/) in Munich, where I work on Microsoft 365, Entra identity, and IT strategy. Much of what you find here grew out of what I build alongside that, a good part of it for Home Assistant.
 
-Here are some ideas to get you started:
+## 🏠 Home Assistant
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Electricity is cheaper if you know when
+
+[**Tibber Prices & Planning**](https://github.com/jpawlowski/hass.tibber_prices) turns Tibber's quarter-hourly prices into best and peak price periods, forecasts, scheduling actions, and its own dashboard cards. It's in the HACS default store. Not affiliated with Tibber.
+
+<a href="https://github.com/jpawlowski/hass.tibber_prices">
+  <img src="https://raw.githubusercontent.com/jpawlowski/hass.tibber_prices/main/docs/user/static/img/dashboard-overview.jpg" alt="Dashboard built with Tibber Prices" width="100%">
+</a>
+
+[![Release](https://img.shields.io/github/v/release/jpawlowski/hass.tibber_prices)](https://github.com/jpawlowski/hass.tibber_prices/releases)
+[![Stars](https://img.shields.io/github/stars/jpawlowski/hass.tibber_prices)](https://github.com/jpawlowski/hass.tibber_prices)
+
+### Writing your own integration? Don't start from an empty folder
+
+- [**Integration Blueprint**](https://github.com/jpawlowski/ha-integration-blueprint) is a template repository with the structure, checks, and dev container already in place, ready for AI coding agents.
+- [**haci skills**](https://github.com/jpawlowski/ha-custom-integration-skills) teach your agent current Home Assistant practice. They work in any integration repository.
+- [**Blueprint Collection**](https://github.com/jpawlowski/ha.blueprint_collection) gives automation blueprints a real runtime and tests.
+
+## 🔐 Microsoft 365 and Entra
+
+### Your guests should know whom to ask
+
+[**Guest Sponsor Info**](https://github.com/workoho/spfx-guest-sponsor-info) is a SharePoint Online web part for landing pages in Entra resource tenants. It shows signed-in guests who their sponsors are.
+
+## 🛠️ Servers, terminals, and agents that should be careful
+
+- [**Hostwarden**](https://github.com/hostwarden/hostwarden) is a set of rules that turns an AI coding assistant into a cautious sysadmin for Linux, FreeBSD, and macOS. It continues Heinzel.
+- [**Nerd Fonts Installer**](https://github.com/jpawlowski/nerd-fonts-installer-PS) gets your terminal fonts in place with one PowerShell line, on Windows, macOS, or Linux.
+- [**OpenID Connect for OPNsense**](https://github.com/jpawlowski/opnsense-openid-connect) adds single sign-on to the WebGUI. Your local login stays as the way back in.
+- [**MTA-STS template**](https://github.com/jpawlowski/mta-sts.template) hosts your mail transport security policy on GitHub Pages.
+
+## 🤝 In other people's code
+
+Some of my work lives where it isn't mine: [OPNsense](https://github.com/opnsense/core/pulls?q=is%3Apr+author%3Ajpawlowski), [vutuv](https://github.com/wintermeyer/vutuv/pulls?q=is%3Apr+author%3Ajpawlowski), [Cover Control Automation](https://github.com/hvorragend/ha-blueprints/pulls?q=is%3Apr+author%3Ajpawlowski), [UniFi common addons](https://github.com/unifi-utilities/unifi-common-addons/pulls?q=is%3Apr+author%3Ajpawlowski), and [Poweradmin](https://github.com/poweradmin/poweradmin/pulls?q=is%3Apr+author%3Ajpawlowski).
+
+---
+
+[Blog](https://julian.pawlowski.me/) · [LinkedIn](https://www.linkedin.com/in/julianpawlowski) · [Mastodon](https://chaos.social/@Loredo)
