@@ -40,4 +40,4 @@ Some of my work lives where it isn't mine: [OPNsense](https://github.com/opnsens
 
 ---
 
-[Blog](https://julian.pawlowski.me/) · [LinkedIn](https://www.linkedin.com/in/julianpawlowski) · [Mastodon](https://chaos.social/@Loredo)
+[LinkedIn](https://www.linkedin.com/in/julianpawlowski) · [Mastodon](https://chaos.social/@Loredo)
