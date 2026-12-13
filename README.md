@@ -6,6 +6,12 @@ Over the past months, a lot of my time has gone into AI agents: setting up the h
 
 Much of what's on this page grew out of what I build alongside that, a good part of it for Home Assistant.
 
+<p>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/jpawlowski/49CF196BABDD26B7?sharingId=AA9DA0A53DE90F21"><img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg" alt="" height="32" align="middle"> Microsoft 365 Certified: Administrator Expert</a><br>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/jpawlowski/6A013F342F593966?sharingId=AA9DA0A53DE90F21"><img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" alt="" height="32" align="middle"> Microsoft 365 Certified: Security Administrator Associate</a><br>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/jpawlowski/E95A5AF15A22DCB1?sharingId=AA9DA0A53DE90F21"><img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" alt="" height="32" align="middle"> Microsoft 365 Certified: Teams Administrator Associate</a>
+</p>
+
 ## 🏠 Home Assistant
 
 ### Electricity is cheaper if you know when
