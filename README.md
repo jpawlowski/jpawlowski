@@ -1,5 +1,3 @@
-# Julian Pawlowski
-
 I'm a founding partner at [Workoho](https://workoho.com/) in Munich, where I work on Microsoft 365, Entra identity, and IT strategy. Much of what you find here grew out of what I build alongside that, a good part of it for Home Assistant.
 
 ## 🏠 Home Assistant
