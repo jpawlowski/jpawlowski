@@ -1,4 +1,10 @@
-I'm a founding partner at [Workoho](https://workoho.com/) in Munich, where I work on Microsoft 365, Entra identity, and IT strategy. Much of what you find here grew out of what I build alongside that, a good part of it for Home Assistant.
+# Enterprise architecture, security, and AI agents
+
+I'm a founding partner at [Workoho](https://workoho.com/) in Munich and advise companies on enterprise architecture. The focus keeps moving. Security drives much of it, and identity is always part of the picture.
+
+Over the past months, a lot of my time has gone into AI agents: setting up the harness around them so they work equally well for everyone on a team and follow the company's processes. I also build software behind our own services.
+
+Much of what's on this page grew out of what I build alongside that, a good part of it for Home Assistant.
 
 ## 🏠 Home Assistant
 
