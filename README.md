@@ -9,7 +9,10 @@ I'm a founding partner at [Workoho](https://workoho.com/) in Munich, where I wor
 [**Tibber Prices & Planning**](https://github.com/jpawlowski/hass.tibber_prices) turns Tibber's quarter-hourly prices into best and peak price periods, forecasts, scheduling actions, and its own dashboard cards. It's in the HACS default store. Not affiliated with Tibber.
 
 <a href="https://github.com/jpawlowski/hass.tibber_prices">
-  <img src="https://raw.githubusercontent.com/jpawlowski/hass.tibber_prices/main/docs/user/static/img/dashboard-overview.jpg" alt="Dashboard built with Tibber Prices" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jpawlowski/hass.tibber_prices/main/docs/user/static/img/dashboard-overview-dark.jpg">
+    <img src="https://raw.githubusercontent.com/jpawlowski/hass.tibber_prices/main/docs/user/static/img/dashboard-overview.jpg" alt="Dashboard built with Tibber Prices" width="100%">
+  </picture>
 </a>
 
 [![Release](https://img.shields.io/github/v/release/jpawlowski/hass.tibber_prices)](https://github.com/jpawlowski/hass.tibber_prices/releases)
