@@ -34,6 +34,7 @@ I'm a founding partner at [Workoho](https://workoho.com/) in Munich, where I wor
 
 - [**Hostwarden**](https://github.com/hostwarden/hostwarden) is a set of rules that turns an AI coding assistant into a cautious sysadmin for Linux, FreeBSD, and macOS. It continues Heinzel.
 - [**Nerd Fonts Installer**](https://github.com/jpawlowski/nerd-fonts-installer-PS) gets your terminal fonts in place with one PowerShell line, on Windows, macOS, or Linux.
+- [**Dev Container Features**](https://github.com/jpawlowski/devcontainer-features) add PnP.PowerShell, CLI for Microsoft 365, Cascadia Code, and an extended PowerShell setup to your dev container.
 - [**OpenID Connect for OPNsense**](https://github.com/jpawlowski/opnsense-openid-connect) adds single sign-on to the WebGUI. Your local login stays as the way back in.
 - [**MTA-STS template**](https://github.com/jpawlowski/mta-sts.template) hosts your mail transport security policy on GitHub Pages.
 
